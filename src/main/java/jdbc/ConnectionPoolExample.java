@@ -20,7 +20,10 @@ public class ConnectionPoolExample {
 
         printPoolInfo(pool);
 
-        c1.close();
+//        c1.close();
+
+        Connection c3 = pool.getConnection();
+
 
         printPoolInfo(pool);
     }
